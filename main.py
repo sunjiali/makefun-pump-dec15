@@ -7,7 +7,7 @@ no environment reads; candidates are sorted by score, then mint address.
 
 The entry signal is the speed at which real SOL is still arriving in a
 young coin's bonding curve, not just the level it has reached. A coin
-qualifies when, over roughly the last 300 slots, its real reserves have
+qualifies when, over roughly the last 150 slots, its real reserves have
 grown by at least a quarter, its price is up a moderate (not parabolic)
 amount, buy flow dominates recent volume, a broad set of distinct buyers
 has shown up, and the price still sits close to its peak -- strength that
@@ -49,15 +49,15 @@ PACE_COINS = 26                            # aim above the guardrail
 
 # --- entry signal ------------------------------------------------------------
 AGE_MIN_SLOTS = 60
-AGE_MAX_SLOTS = 1500
-REAL_MIN = 7 * SOL // 2                    # 3.5 SOL of real reserves
+AGE_MAX_SLOTS = 400
+REAL_MIN = 4 * SOL                         # 4 SOL of real reserves
 REAL_MAX = 55 * SOL                        # late curve: upside capped
-TRADES_MIN = 18
-BUYERS_MIN = 10
-LOOKBACK_SLOTS = 300
+TRADES_MIN = 24
+BUYERS_MIN = 12
+LOOKBACK_SLOTS = 150
 VELOCITY_MIN_BPS = 2500                    # real reserves +25% over lookback
-MOM_MIN_BPS = 800                          # price +8% over lookback ...
-MOM_MAX_BPS = 12000                        # ... but not more than +120%
+MOM_MIN_BPS = 1200                         # price +12% over lookback ...
+MOM_MAX_BPS = 10000                        # ... but not more than +100%
 PEAK_DD_MAX_BPS = 2000                     # price within 20% of its peak
 FLOW_SLOTS = 500
 BUY_SHARE_MIN_BPS = 6000                   # buys >= 60% of recent flow

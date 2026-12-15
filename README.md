@@ -15,12 +15,12 @@ order logs.
 ## Strategy
 
 **Entry — reserve velocity, not just reserve level.** A young coin
-qualifies only while real SOL is still arriving fast: real reserves up at
-least 25% over roughly the last 300 slots, price up a moderate 8–120%
-over the same lookback (strength, not a parabola), buys at least 60% of
-recent flow, at least 10 distinct buyers and 18 trades, 3.5–55 SOL of
-real reserves, and price still within 20% of its peak so we are not
-buying distribution. Stake ladders with proven liquidity — up to
+(age ≤400 slots) qualifies only while real SOL is still arriving fast:
+real reserves up at least 25% over roughly the last 150 slots, price up
+a moderate 12–100% over the same lookback (strength, not a parabola),
+buys at least 60% of recent flow, at least 12 distinct buyers and 24
+trades, 4–55 SOL of real reserves, and price still within 20% of its
+peak so we are not buying distribution. Stake ladders with proven liquidity — up to
 0.45 SOL near the harness size cap (1% of real reserves) for deep
 curves, 0.30 SOL for shallow ones — because a round trip costs about
 2.5% in fees and thin coins cannot pay that toll. Candidates touched by
